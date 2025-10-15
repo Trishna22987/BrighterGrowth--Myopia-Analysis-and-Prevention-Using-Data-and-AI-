@@ -1,4 +1,5 @@
-**BrighterGrowth — Myopia Analysis & Prevention Using Data and AI | (Feb-Jun 2025)**
+<img width="133" height="131" alt="image" src="https://github.com/user-attachments/assets/d9bc1da8-9794-4eb9-83e2-9bb949c1bf36" />
+<H1>BrighterGrowth — Myopia Analysis & Prevention Using Data and AI | (Feb-Jun 2025)</H1>
 
 BrighterGrowth is our capstone project from the Master of Data Science at Monash University, developed over three major iterations across Semester 1 (2025).
 The project brings together machine learning, health analytics, and generative AI to support early detection and prevention of childhood myopia (short-sightedness) through data-driven insights and storytelling.
@@ -68,3 +69,21 @@ GitHub • Docker • DigitalOcean • SupaBase • FAISS Indexing • CI Workfl
 Trishna Chakraborty, Muhammad Omer Khan, Yujie Hu, jenxian Wang, Tingkai Yang
 
 Master of Data Science ( Monash University | 2023 – 2025 )
+
+**Rag Interafce**
+<img width="1238" height="878" alt="image" src="https://github.com/user-attachments/assets/c99d6fcf-93c3-490e-a4e2-1b9041a20105" />
+
+
+**Nutrition Recommender Interface**
+<img width="1479" height="841" alt="image" src="https://github.com/user-attachments/assets/80c7beac-7b80-4c74-bffe-0acb56e40cee" />
+
+**Data Results**
+<img width="790" height="673" alt="image" src="https://github.com/user-attachments/assets/b7beec15-2728-467b-b1ef-65631f6dc29b" />
+<img width="991" height="519" alt="image" src="https://github.com/user-attachments/assets/cc2b3f05-aff3-4926-8a00-67ac09b8e755" />
+<img width="446" height="369" alt="image" src="https://github.com/user-attachments/assets/f358393b-1739-46b5-811a-c8b97052909b" />
+<img width="1262" height="697" alt="image" src="https://github.com/user-attachments/assets/6f69e1b6-c966-4325-a353-410e8a0e534a" />
+<img width="690" height="645" alt="image" src="https://github.com/user-attachments/assets/fbfa4104-b868-4ee6-99f8-9dfc4cb13969" />
+
+
+
+
