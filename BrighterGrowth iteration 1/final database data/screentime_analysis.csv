@@ -1,0 +1,9 @@
+age_group,male_percent_with_same_gender,female_percent_with_same_gender,male_vs_female_screentime,gender,screentime_hr,screentime_comparison,participation_percent
+5 to 8 year olds,31.44,31.46,105.33,Male,2.37,5.3% more than females,31.44
+9 to 11 year olds,23.79,24.07,105.26,Male,2.8,5.3% more than females,23.79
+12 to 14 year olds,22.1,21.87,103.24,Male,3.19,3.2% more than females,22.1
+15 year olds,22.67,22.6,101.83,Male,3.33,1.8% more than females,22.67
+5 to 8 year olds,31.44,31.46,105.33,Female,2.25,(-5.1%) less than males,31.46
+9 to 11 year olds,23.79,24.07,105.26,Female,2.66,(-5.0%) less than males,24.07
+12 to 14 year olds,22.1,21.87,103.24,Female,3.09,(-3.1%) less than males,21.87
+15 year olds,22.67,22.6,101.83,Female,3.27,(-1.8%) less than males,22.6
